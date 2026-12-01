@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lawrenceville Family Law &amp; Criminal Defense Lawyer | The Law Firm of Christopher T. Adams, P.C.</title>
+  <meta name="description" content="Family law, divorce, criminal defense and DUI representation in Gwinnett County, Georgia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
+  <style>
+/* ---------- Tokens ---------- */
+:root {
+  --black: #000;
+  --ink: #0d0d0d;
+  --text: #fff;
+  --red: #8e1a1a;
+  --red-bright: #c4161c;
+  --cream: #fffbd0;
+  --focus: #ffd84d;
+  --font: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  /* Drop a photo at assets/hero.jpg to show it behind the hero */
+  --hero-photo: url("assets/hero.jpg");
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 6rem; }
+body { margin: 0; font-family: var(--font); background: var(--black); color: var(--text); line-height: 1.5; }
+ul { list-style: none; margin: 0; padding: 0; }
+a { color: inherit; }
+
+/* ---------- Accessibility helpers ---------- */
+.skip-link {
+  position: absolute; left: 1rem; top: -4rem; z-index: 100;
+  background: var(--focus); color: #000; padding: .75rem 1rem; font-weight: 700; border-radius: 4px;
+}
+.skip-link:focus { top: 1rem; }
+
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: relative; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+  padding: 1.5rem clamp(1rem, 5vw, 5.75rem);
+  background: var(--black);
+}
+.logo { text-decoration: none; display: grid; line-height: 1.1; }
+.logo-small { font-size: .625rem; letter-spacing: .3em; text-transform: uppercase; }
+.logo-name { font-weight: 700; font-size: 1.25rem; letter-spacing: .08em; text-transform: uppercase; }
+.logo-pc { font-weight: 400; letter-spacing: .05em; }
+
+.primary-nav > ul { display: flex; flex-wrap: wrap; gap: .5rem 2rem; align-items: center; }
+.primary-nav a, .primary-nav button {
+  font: inherit; font-size: 1.125rem; text-transform: uppercase; color: var(--text);
+  background: none; border: 0; padding: .25rem 0; cursor: pointer; text-decoration: none;
+}
+.primary-nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--cream); text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.primary-nav a:hover, .primary-nav button:hover { color: var(--cream); }
+.has-menu { position: relative; }
+.has-menu > button::after { content: ""; display: inline-block; margin-left: .5rem; width: .45em; height: .45em; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.15em) rotate(45deg); }
+.has-menu > button[aria-expanded="true"]::after { transform: translateY(.05em) rotate(-135deg); }
+.submenu { position: absolute; top: 100%; left: 0; min-width: 14rem; background: var(--ink); border: 1px solid var(--cream); padding: .5rem 0; z-index: 20; }
+.submenu a { display: block; padding: .5rem 1rem; }
+.submenu a:hover { background: var(--red); color: var(--text); }
+
+.phone { font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 800; color: var(--cream); text-decoration: none; }
+.phone:hover { text-decoration: underline; }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative; overflow: hidden;
+  display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem;
+  padding: 7rem clamp(1rem, 5vw, 5.75rem) 6rem;
+  min-height: 52rem;
+  background:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.8)),
+    var(--hero-photo) center / cover no-repeat,
+    radial-gradient(ellipse at 40% 90%, #3a3f2a, #14161a 60%, #050505);
+}
+.hero-bands { position: absolute; inset: 0; pointer-events: none; }
+.hero-bands::before, .hero-bands::after {
+  content: ""; position: absolute; inset: 0; background: var(--red); opacity: .9;
+}
+/* Two diagonal stripes, drawn as parallelograms across the full hero */
+.hero-bands::before { clip-path: polygon(36% 0, 48% 0, 66% 100%, 54% 100%); }
+.hero-bands::after  { clip-path: polygon(59% 0, 70% 0, 90% 100%, 79% 100%); }
+
+.hero-copy, .practice { position: relative; z-index: 1; }
+
+/*
+  Accessibility fix #1 – contrast.
+  The original paragraph text sits partly over red bands and a bright photo.
+  A solid dark panel behind the copy guarantees ≥ 7:1 contrast (WCAG AAA)
+  everywhere the text appears, regardless of the image underneath.
+*/
+.hero-copy {
+  align-self: start;
+  background: rgba(0, 0, 0, .78);
+  padding: 2rem;
+  border-left: 4px solid var(--red-bright);
+}
+.hero-copy h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 4.2vw, 3.25rem); line-height: 1.2; text-transform: uppercase; font-weight: 800; }
+.hero-copy h1::after { content: ""; display: block; width: 4rem; height: 2px; margin-top: 1.5rem; background: var(--red-bright); }
+.hero-copy p { margin: 0 0 1.5rem; font-size: 1.25rem; max-width: 62ch; }
+
+/* ---------- Practice areas ---------- */
+.practice h2 { margin: 0 0 2.5rem; font-size: clamp(2rem, 4.2vw, 3.25rem); text-transform: uppercase; font-weight: 800; text-align: center; }
+.practice h2::after { content: ""; display: block; width: 4rem; height: 2px; margin: 1.5rem auto 0; background: var(--red-bright); }
+.practice-list { display: grid; gap: 2rem; }
+
+/*
+  Accessibility fix #2 – keyboard and screen-reader access.
+  Cards are real links (focusable, announced as "link"), icons are hidden from
+  assistive tech, and the staggered layout is kept inside the viewport so it
+  reflows instead of being clipped off-screen.
+*/
+.practice-list a {
+  display: flex; align-items: center; gap: 1.25rem; min-height: 7.25rem;
+  padding: 1rem 1.5rem; text-decoration: none;
+  background: rgba(10, 10, 10, .92);
+  border: 2px solid var(--cream); border-left-width: 8px;
+  font-size: 1.5rem; font-weight: 700; text-transform: uppercase;
+  transition: background-color .2s;
+}
+.practice-list a:hover { background: var(--red); }
+.practice-list svg { width: 3.5rem; height: 3.5rem; flex: none; fill: none; stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (min-width: 1000px) {
+  .practice-list li:nth-child(2) { margin-left: 1.5rem; }
+  .practice-list li:nth-child(3) { margin-left: 3rem; }
+  .practice-list li:nth-child(4) { margin-left: 4.5rem; }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 999px) {
+  .hero { grid-template-columns: 1fr; padding-top: 4rem; }
+}
+
+</style>
+</head>
+<body>
+  <!-- Accessibility fix: lets keyboard and screen-reader users bypass the nav -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="/" aria-label="The Law Firm of Christopher T. Adams, P.C. – home">
+      <span class="logo-small">The Law Firm of</span>
+      <span class="logo-name">Christopher T. Adams<span class="logo-pc">, P.C.</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li class="has-menu">
+          <button type="button" aria-expanded="false" aria-controls="menu-firm">Firm Overview</button>
+          <ul id="menu-firm" class="submenu" hidden>
+            <li><a href="/attorney-profile">Attorney Profile</a></li>
+            <li><a href="/testimonials">Testimonials</a></li>
+          </ul>
+        </li>
+        <li class="has-menu">
+          <button type="button" aria-expanded="false" aria-controls="menu-practice">Practice Areas</button>
+          <ul id="menu-practice" class="submenu" hidden>
+            <li><a href="/family-law">Family Law</a></li>
+            <li><a href="/divorce">Divorce</a></li>
+            <li><a href="/criminal-defense">Criminal Defense</a></li>
+            <li><a href="/dui">DUI</a></li>
+          </ul>
+        </li>
+        <li><a href="/client-forms">Client Forms</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="phone" href="tel:+17706761083" aria-label="Call 770-676-1083">770-676-1083</a>
+  </header>
+
+  <main id="main" class="hero">
+    <div class="hero-bands" aria-hidden="true"></div>
+
+    <section class="hero-copy" aria-labelledby="hero-title">
+      <h1 id="hero-title">Helping clients lessen the impact of a conviction</h1>
+      <p>A criminal conviction can impact every aspect of your life. Beyond fines and possible incarceration, a record can make it difficult to secure employment, housing, or educational opportunities. When your future is on the line, you need a strong defense to protect your rights and reputation.</p>
+      <p>Christopher Adams is a skilled criminal defense attorney who understands these far-reaching ramifications. As your advocate, he will strive to mount a vigorous defense to protect your rights and prospects. His comprehensive knowledge enables him to craft assertive strategies tailored to your unique circumstances.</p>
+      <p>Connect with him today to begin developing your line of defense.</p>
+    </section>
+
+    <section class="practice" aria-labelledby="practice-title">
+      <h2 id="practice-title">Practice Areas</h2>
+      <ul class="practice-list">
+        <li>
+          <a href="/family-law">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><circle cx="16" cy="12" r="5"/><circle cx="30" cy="10" r="4"/><path d="M6 32v-8a10 10 0 0 1 20 0v8M28 22a8 8 0 0 1 12 7v3M14 42h20M24 42V30M16 36l-4 6h8zM32 36l-4 6h8z"/></svg>
+            <span>Family Law</span>
+          </a>
+        </li>
+        <li>
+          <a href="/divorce">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><path d="M24 40 8 24a9 9 0 0 1 16-8 9 9 0 0 1 16 8L24 40z"/><path d="m18 22 6 4-4 4 6 4"/></svg>
+            <span>Divorce</span>
+          </a>
+        </li>
+        <li>
+          <a href="/criminal-defense">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><circle cx="16" cy="16" r="9"/><circle cx="32" cy="16" r="9"/><circle cx="16" cy="38" r="5"/><circle cx="32" cy="38" r="5"/><path d="M16 25v8M32 25v8"/></svg>
+            <span>Criminal Defense</span>
+          </a>
+        </li>
+        <li>
+          <a href="/dui">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><circle cx="20" cy="26" r="15"/><circle cx="20" cy="26" r="4"/><path d="M20 22v-7M17 29l-9 5M23 29l9 5M36 12h6v8h-6zM38 8h2v4h-2z"/></svg>
+            <span>DUI</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+// Accessible disclosure menus for the primary navigation.
+(() => {
+  const buttons = document.querySelectorAll('.primary-nav .has-menu > button');
+
+  const setOpen = (button, open) => {
+    button.setAttribute('aria-expanded', String(open));
+    document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
+  };
+  const closeAll = () => buttons.forEach((b) => setOpen(b, false));
+
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const willOpen = button.getAttribute('aria-expanded') !== 'true';
+      closeAll();
+      setOpen(button, willOpen);
+    });
+  });
+
+  // Escape closes the menu and returns focus to its button.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const open = [...buttons].find((b) => b.getAttribute('aria-expanded') === 'true');
+    if (open) { setOpen(open, false); open.focus(); }
+  });
+
+  // Click outside closes menus.
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.has-menu')) closeAll();
+  });
+})();
+
+</script>
+</body>
+</html>
