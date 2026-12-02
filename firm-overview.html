@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
@@ -30,14 +30,75 @@
             <li><a href="/testimonials">Testimonials</a></li>
           </ul>
         </li>
-        <li class="has-menu">
+        <li class="has-menu has-mega">
           <button type="button" aria-expanded="false" aria-controls="menu-practice">Practice Areas</button>
-          <ul id="menu-practice" class="submenu" hidden>
-            <li><a href="/family-law">Family Law</a></li>
-            <li><a href="/divorce">Divorce</a></li>
-            <li><a href="/criminal-defense">Criminal Defense</a></li>
-            <li><a href="/dui">DUI</a></li>
-          </ul>
+          <div id="menu-practice" class="mega" hidden>
+            <div class="mega-scroll" tabindex="0" role="region" aria-label="Practice areas. Scroll to see all options.">
+              <!-- Shortcuts for returning visitors -->
+              <div class="quick">
+                <span class="quick-label" id="quick-label">Quick links:</span>
+                <ul aria-labelledby="quick-label">
+                  <li><a href="/family-law">Family Law</a></li>
+                  <li><a href="/divorce">Divorce</a></li>
+                  <li><a href="/criminal-defense">Criminal Defense</a></li>
+                  <li><a href="/dui">DUI</a></li>
+                  <li><a href="/contact">Contact Us</a></li>
+                </ul>
+              </div>
+              <!-- Everything is listed, grouped under headings: nothing is hidden behind hover -->
+              <div class="mega-groups">
+          <section class="mega-group " aria-labelledby="g-family-law">
+            <h3 id="g-family-law"><a href="/family-law">Family Law</a></h3>
+            <ul>
+              <li><a href="#">Child Custody</a></li>
+              <li><a href="#">Child Support</a></li>
+              <li><a href="#">Modifications</a></li>
+            </ul>
+          </section>
+          <section class="mega-group " aria-labelledby="g-divorce">
+            <h3 id="g-divorce"><a href="/divorce">Divorce</a></h3>
+            <ul>
+              <li><a href="#">Contested Divorce</a></li>
+              <li><a href="#">Uncontested Divorce</a></li>
+              <li><a href="#">Property Division</a></li>
+            </ul>
+          </section>
+          <section class="mega-group wide" aria-labelledby="g-criminal-defense">
+            <h3 id="g-criminal-defense"><a href="/criminal-defense">Criminal Defense</a></h3>
+            <ul>
+              <li><a href="#">Lawrenceville Municipal Court Defense Guide</a></li>
+              <li><a href="#">Athens Criminal Law Attorney</a></li>
+              <li><a href="#">Watkinsville Criminal Law Attorney</a></li>
+              <li><a href="#">Assault vs. Aggravated Assault</a></li>
+              <li><a href="#">Child Molestation</a></li>
+              <li><a href="#">Domestic Violence &amp; Protective Orders</a></li>
+              <li><a href="#">Domestic Violence FAQs</a></li>
+              <li><a href="#">Drug Trafficking / Intent to Distribute</a></li>
+              <li><a href="#">Heroin / Opioid-Related Offenses</a></li>
+              <li><a href="#">Marijuana Defense</a></li>
+              <li><a href="#">Minor in Possession of Alcohol</a></li>
+              <li><a href="#">Prescription Drug Charges</a></li>
+            </ul>
+          </section>
+          <section class="mega-group " aria-labelledby="g-dui">
+            <h3 id="g-dui"><a href="/dui">DUI</a></h3>
+            <ul>
+              <li><a href="#">First Offense</a></li>
+              <li><a href="#">License Suspension</a></li>
+            </ul>
+          </section>
+          <section class="mega-group" aria-labelledby="g-more">
+            <h3 id="g-more">More Practice Areas</h3>
+            <ul>
+              <li><a href="#">Juvenile Court Issues</a></li>
+              <li><a href="#">Personal Injury</a></li>
+              <li><a href="#">Appeals</a></li>
+              <li><a href="#">Business Law</a></li>
+            </ul>
+          </section>
+              </div>
+            </div>
+          </div>
         </li>
         <li><a href="/client-forms">Client Forms</a></li>
         <li><a href="/blog">Blog</a></li>
@@ -135,6 +196,70 @@
       </ul>
     </aside>
   </div>
+
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="footer-inner">
+      <h2 id="footer-title">Contact the Office</h2>
+
+      <div class="footer-grid">
+        <section class="footer-col" aria-labelledby="footer-address">
+          <h3 id="footer-address">Address</h3>
+          <address>
+            125 1/2 N. Perry Street<br>
+            Lawrenceville, GA 30046
+          </address>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=125+1%2F2+N+Perry+Street+Lawrenceville+GA+30046" target="_blank" rel="noopener noreferrer">
+            Get directions<span class="visually-hidden"> to the Lawrenceville office (opens in a new tab)</span>
+          </a>
+        </section>
+
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html" aria-label="The Law Firm of Christopher T. Adams, P.C. – home">
+            <span class="logo-small">The Law Firm of</span>
+            <span class="logo-name">Christopher T. Adams<span class="logo-pc">, P.C.</span></span>
+          </a>
+          <ul class="social" aria-label="Social media">
+            <li>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.7V13h2.7v8h3.1z"/></svg>
+                <span class="visually-hidden">Facebook (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.2 21H2.1l7.2-8.3L1.7 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.1 4.7H5.3l11.4 14.5z"/></svg>
+                <span class="visually-hidden">X, formerly Twitter (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.8h4V21H3V9.8zm6.5 0h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.9 2.6 4.9 6V21h-4v-5c0-1.200 0-2.800-1.800-2.800S13.500 14.600 13.500 16V21h-4V9.800z"/></svg>
+                <span class="visually-hidden">LinkedIn (opens in a new tab)</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <section class="footer-col" aria-labelledby="footer-phone">
+          <h3 id="footer-phone">Phone</h3>
+          <p>Phone: <a href="tel:+17706761083">770-676-1083</a></p>
+          <a class="btn" href="#">Review us</a>
+        </section>
+      </div>
+
+      <div class="footer-legal">
+        <p>&copy; 2026 <a href="index.html">The Law Firm of Christopher T. Adams, P.C.</a> &bull; All Rights Reserved</p>
+        <nav aria-label="Footer">
+          <ul>
+            <li><a href="#">Disclaimer</a></li>
+            <li><a href="#">Site Map</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </nav>
+        <a class="to-top" href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
