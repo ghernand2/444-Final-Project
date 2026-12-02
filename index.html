@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body id="top">
   <!-- Accessibility fix: lets keyboard and screen-reader users bypass the nav -->
@@ -101,7 +101,7 @@
             </div>
           </div>
         </li>
-        <li><a href="/client-forms">Client Forms</a></li>
+        <li><a href="client-forms.html">Client Forms</a></li>
         <li><a href="/blog">Blog</a></li>
         <li><a href="/contact">Contact</a></li>
       </ul>
@@ -150,6 +150,75 @@
       </ul>
     </section>
   </main>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="cta-inner">
+      <h2 id="cta-title">How can we help you?</h2>
+      <p class="cta-lead">Contact us today for a free initial consultation.</p>
+
+      <div class="cta-body">
+        <img class="cta-dog" src="assets/bulldog.jpg" alt="" width="650" height="875">
+
+        <form id="contact-form" class="contact-form" novalidate data-endpoint="">
+          <p class="form-note">All fields are required unless marked <strong>optional</strong>.</p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="cf-first">First name <span class="tag">(required)</span></label>
+              <input id="cf-first" name="first_name" type="text" autocomplete="given-name" required aria-describedby="cf-first-error">
+              <p class="error" id="cf-first-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="cf-last">Last name <span class="tag">(required)</span></label>
+              <input id="cf-last" name="last_name" type="text" autocomplete="family-name" required aria-describedby="cf-last-error">
+              <p class="error" id="cf-last-error" hidden></p>
+            </div>
+          </div>
+
+          <fieldset class="pref" aria-describedby="cf-pref-error">
+            <legend>How would you like us to contact you? <span class="tag">(required)</span></legend>
+            <label class="choice"><input type="radio" name="preferred" value="phone" required> Phone call or text</label>
+            <label class="choice"><input type="radio" name="preferred" value="email"> Email</label>
+            <p class="error" id="cf-pref-error" hidden></p>
+          </fieldset>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="cf-phone">Phone number <span class="tag" id="cf-phone-tag">(optional)</span></label>
+              <input id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="cf-phone-hint cf-phone-error">
+              <p class="hint" id="cf-phone-hint">Example: 770-555-0123</p>
+              <p class="error" id="cf-phone-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email address <span class="tag" id="cf-email-tag">(optional)</span></label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" aria-describedby="cf-email-hint cf-email-error">
+              <p class="hint" id="cf-email-hint">Example: name@example.com</p>
+              <p class="error" id="cf-email-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cf-message">Your message <span class="tag">(optional)</span></label>
+            <p class="hint" id="cf-message-hint">Briefly describe how we can help. Please do not include confidential details.</p>
+            <textarea id="cf-message" name="message" rows="6" placeholder="Type your message here" aria-describedby="cf-message-hint"></textarea>
+          </div>
+
+          <div class="consent field">
+            <label class="choice consent-label" for="cf-consent">
+              <input id="cf-consent" name="consent" type="checkbox" required aria-describedby="cf-consent-error">
+              <span>I understand that the information I enter here will be sent to The Law Firm of Christopher T. Adams, P.C. so they can respond to my request. Sending this form does not create an attorney-client relationship. <span class="tag">(required)</span></span>
+            </label>
+            <p class="error" id="cf-consent-error" hidden></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="submit">Submit</button>
+          </div>
+          <div id="cf-status" class="status" role="status" aria-live="polite" tabindex="-1"></div>
+        </form>
+      </div>
+    </div>
+  </section>
 
   <footer class="site-footer" aria-labelledby="footer-title">
     <div class="footer-inner">
@@ -215,6 +284,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
+  <script src="form.js?v=5"></script>
 </body>
 </html>
