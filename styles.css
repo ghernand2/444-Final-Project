@@ -308,3 +308,87 @@ a { color: inherit; }
   .footer-brand { order: -1; }
   .footer-legal { justify-content: center; text-align: center; }
 }
+
+
+/* =========================================================
+   Client forms page: download links
+   ========================================================= */
+.notice { display: flex; gap: 1rem; align-items: flex-start; margin: 0 0 2.5rem; padding: 1.25rem 1.5rem; background: #fff7e0; border: 2px solid #8a6d00; border-left-width: 8px; color: #222; }
+.notice svg { flex: none; margin-top: .15rem; fill: none; stroke: #5a4500; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.page-content .notice p { margin: 0; font-size: 1.125rem; }
+.page-content .list-title { margin: 0 0 1rem; font-size: 1.5rem; color: #222; text-transform: none; }
+.page-content .doc-list { list-style: none; padding: 0; margin: 0; }
+.doc-list li + li { margin-top: .75rem; }
+.page-content a.doc-link {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  padding: 1rem 1.25rem; min-height: 4rem; background: #fff; border: 2px solid #222;
+  color: #111; text-decoration: none; font-size: 1.25rem; font-weight: 600;
+}
+.doc-title { text-decoration: underline; text-underline-offset: 4px; }
+.doc-badge { display: inline-flex; align-items: center; gap: .5rem; flex: none; padding: .45rem .9rem; background: #0d0d0d; color: #fff; font-size: 1rem; font-weight: 700; text-transform: uppercase; border-radius: 4px; }
+.doc-badge svg { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.page-content a.doc-link:hover { background: #fdecec; border-color: #b3151a; }
+.page-content a.doc-link:hover .doc-badge { background: #b3151a; }
+
+/* =========================================================
+   "How can we help you?" contact form (every page, above footer)
+   Accessibility notes:
+   - Every field has a visible label; required/optional is written out, not just a star
+   - Fields are light with a dark border so the typing area is obvious
+   - Errors are text (not only color) and tied to their field
+   - Required consent checkbox must be ticked before sending
+   ========================================================= */
+.cta { background: #0f0f0f; color: #fff; padding: 3.5rem clamp(1rem, 5vw, 5.75rem) 0; }
+.cta-inner { max-width: 72rem; margin: 0 auto; }
+.cta h2 { margin: 0; text-align: center; font-size: clamp(1.75rem, 3.5vw, 2.75rem); text-transform: uppercase; font-weight: 800; }
+.cta h2::after { content: ""; display: block; width: 4rem; height: 2px; margin: 1rem auto 0; background: var(--red-bright); }
+.cta-lead { margin: 1.25rem 0 2rem; text-align: center; font-size: 1.25rem; }
+
+.cta-body { display: grid; grid-template-columns: minmax(12rem, 20rem) minmax(0, 1fr); gap: 3rem; align-items: end; }
+.cta-dog { display: block; width: 100%; height: auto; align-self: end; }
+
+.contact-form { padding-bottom: 3rem; }
+.form-note { margin: 0 0 1.25rem; font-size: 1.0625rem; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.field { margin-bottom: 1.5rem; }
+.contact-form label, .contact-form legend { display: block; margin-bottom: .4rem; font-size: 1.125rem; font-weight: 600; }
+.tag { font-weight: 400; color: #ddd; }
+.hint { margin: 0 0 .4rem; font-size: 1rem; color: #ddd; }
+.field > label + .hint { margin-top: -.1rem; }
+
+.contact-form input[type="text"], .contact-form input[type="tel"], .contact-form input[type="email"], .contact-form textarea {
+  width: 100%; padding: .8rem 1rem; font: inherit; font-size: 1.125rem; color: #111; background: #fff;
+  border: 3px solid #fff; border-radius: 4px; box-shadow: inset 0 0 0 1px #767676;
+}
+.contact-form textarea { min-height: 10rem; resize: vertical; line-height: 1.5; border-color: var(--cream); }
+.contact-form textarea::placeholder { color: #595959; opacity: 1; }
+.contact-form input:focus-visible, .contact-form textarea:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.contact-form [aria-invalid="true"] { border-color: #ff8a8a; }
+
+.pref { margin: 0 0 1.5rem; padding: 0; border: 0; }
+.pref legend { padding: 0; }
+.choice { display: flex; align-items: flex-start; gap: .75rem; padding: .6rem .75rem; margin: 0 0 .4rem !important; font-weight: 400 !important; border: 2px solid transparent; border-radius: 4px; cursor: pointer; }
+.choice:hover { border-color: rgba(255,255,255,.5); }
+.choice input { flex: none; width: 1.5rem; height: 1.5rem; margin: .1rem 0 0; accent-color: var(--red-bright); }
+.pref .choice { display: inline-flex; margin-right: 1rem !important; }
+.consent .choice { background: #1c1c1c; border-color: #767676; padding: 1rem; }
+
+.error { margin: .4rem 0 0; font-size: 1rem; font-weight: 600; color: #ffb4b4; }
+.error::before { content: "Error: "; }
+
+.form-actions { display: flex; justify-content: flex-end; }
+.submit { min-height: 3.25rem; padding: .8rem 2.5rem; font: inherit; font-size: 1.25rem; font-weight: 700; text-transform: uppercase; color: #fff; background: #b3151a; border: 2px solid #fff; border-radius: 4px; cursor: pointer; }
+.submit:hover { background: #d11a20; }
+.submit:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.status { margin-top: 1rem; font-size: 1.125rem; font-weight: 600; }
+.status:empty { display: none; }
+.status[data-state="ok"] { padding: 1rem; background: #0f3d1e; border: 2px solid #7be3a0; }
+.status[data-state="problem"] { padding: 1rem; background: #3d1010; border: 2px solid #ffb4b4; }
+.status:focus { outline: 3px solid var(--focus); }
+
+@media (max-width: 899px) {
+  .cta-body { grid-template-columns: 1fr; gap: 1.5rem; }
+  .cta-dog { max-width: 12rem; margin: 0 auto; order: 2; }
+  .contact-form { order: 1; padding-bottom: 0; }
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+}
